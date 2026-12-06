@@ -45,12 +45,12 @@ Total: **3,163** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 2 | 2 |
-| last180d | 2026-06-08 | 1 | 1 | 1 | 0 | 3 | 10 |
-| 360d | 2025-12-10 | 2 | 1 | 2 | 2 | 3 | 21 |
-| last720d | 2024-12-15 | 4 | 5 | 2 | 6 | 6 | 36 |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-09 | 1 | 1 | 1 | 0 | 3 | 0 |
+| 360d | 2025-12-11 | 2 | 1 | 2 | 2 | 3 | 0 |
+| last720d | 2024-12-16 | 4 | 5 | 2 | 6 | 6 | 36 |
 
 ## Release assets
 
@@ -76,7 +76,7 @@ Total: **3,163** lines of code across **35** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **47** distros on [repology.org](https://repology.org/project/mqttui). **12** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
+Reported by **51** distros on [repology.org](https://repology.org/project/mqttui). **16** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -94,4 +94,4 @@ Install metadata for mqttui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:12:53Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:02:32Z._
