@@ -89,6 +89,13 @@
     - alpine@guddaff.de
   licenses:
     - GPL-3.0-or-later
+- repo: homebrew
+  srcname: mqttui
+  visiblename: mqttui
+  version: 0.24.0
+  origversion: null
+  status: newest
+  summary: Subscribe to a MQTT Topic or publish something quickly from the terminal
 - repo: alpine_3_19
   subrepo: community
   srcname: mqttui
@@ -362,6 +369,58 @@
     - alpine@guddaff.de
   licenses:
     - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mqttui
+  binname: mqttui
+  visiblename: mqttui
+  version: 0.24.0
+  origversion: 0.24.0-r0
+  status: newest
+  summary: Subscribe to a MQTT Topic or publish something quickly from the terminal
+  maintainers:
+    - alpine@guddaff.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mqttui
+  binname: mqttui-bash-completion
+  visiblename: mqttui-bash-completion
+  version: 0.24.0
+  origversion: 0.24.0-r0
+  status: newest
+  summary: Bash completions for mqttui
+  maintainers:
+    - alpine@guddaff.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mqttui
+  binname: mqttui-fish-completion
+  visiblename: mqttui-fish-completion
+  version: 0.24.0
+  origversion: 0.24.0-r0
+  status: newest
+  summary: Fish completions for mqttui
+  maintainers:
+    - alpine@guddaff.de
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mqttui
+  binname: mqttui-zsh-completion
+  visiblename: mqttui-zsh-completion
+  version: 0.24.0
+  origversion: 0.24.0-r0
+  status: newest
+  summary: Zsh completions for mqttui
+  maintainers:
+    - alpine@guddaff.de
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: mqttui
@@ -437,13 +496,6 @@
     - bvp@aur
   licenses:
     - GPL3
-- repo: homebrew
-  srcname: mqttui
-  visiblename: mqttui
-  version: 0.24.0
-  origversion: null
-  status: newest
-  summary: Subscribe to a MQTT Topic or publish something quickly from the terminal
 - repo: homebrew
   srcname: mqttui
   visiblename: mqttui
