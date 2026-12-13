@@ -45,12 +45,12 @@ Total: **3,163** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 2 | 2 |
-| last180d | 2026-06-15 | 1 | 1 | 1 | 0 | 3 | 8 |
-| 360d | 2025-12-17 | 2 | 1 | 2 | 2 | 3 | 21 |
-| last720d | 2024-12-22 | 4 | 5 | 2 | 6 | 6 | 36 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 0 | 2 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 2 | 2 |
+| last180d | 2026-06-16 | 1 | 1 | 1 | 0 | 3 | 8 |
+| 360d | 2025-12-18 | 2 | 1 | 2 | 2 | 3 | 21 |
+| last720d | 2024-12-23 | 4 | 5 | 2 | 6 | 6 | 36 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for mqttui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:37:12Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:42:38Z._
