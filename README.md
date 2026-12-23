@@ -45,12 +45,12 @@ Total: **3,166** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-23 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-23 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last180d | 2026-06-25 | 1 | 1 | 1 | 0 | 3 | 9 |
-| 360d | 2025-12-27 | 2 | 1 | 2 | 2 | 3 | 18 |
-| last720d | 2025-01-01 | 4 | 5 | 2 | 6 | 6 | 37 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-24 | 0 | 0 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-24 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-26 | 1 | 1 | 1 | 0 | 3 | 9 |
+| 360d | 2025-12-28 | 2 | 1 | 2 | 2 | 3 | 18 |
+| last720d | 2025-01-02 | 4 | 5 | 2 | 6 | 6 | 37 |
 
 ## Release assets
 
@@ -74,17 +74,6 @@ Total: **3,166** lines of code across **35** files in the top 5 languages.
 | [mqttui-v0.24.0-x86_64-unknown-linux-gnu.rpm](https://github.com/EdJoPaTo/mqttui/releases/download/v0.24.0/mqttui-v0.24.0-x86_64-unknown-linux-gnu.rpm) | 2.0 MiB | `native/linux/x64/glibc` |
 | [mqttui-v0.24.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/EdJoPaTo/mqttui/releases/download/v0.24.0/mqttui-v0.24.0-x86_64-unknown-linux-gnu.tar.gz) | 2.6 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/mqttui). **16** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.24.0` | ✅ latest |
-| Homebrew | `0.24.0` | ✅ latest |
-| Nix unstable | `0.24.0` | ✅ latest |
-| Alpine edge | `0.24.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mqttui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mqttui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +83,4 @@ Install metadata for mqttui lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:15Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:22:49Z._
